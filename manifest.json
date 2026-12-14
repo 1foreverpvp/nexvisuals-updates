@@ -19,24 +19,6 @@
           "required": true
         }
       ]
-    },
-    "1.16.5": {
-      "fabricLoader": "0.16.10",
-      "javaMajor": 8,
-      "mods": [
-        {
-          "fileName": "fabric-api-1.16.5.jar",
-          "url": "auto:modrinth:fabric-api",
-          "sha256": "",
-          "required": true
-        },
-        {
-          "fileName": "NexVisuals-1.16.5.jar",
-          "url": "https://raw.githubusercontent.com/1foreverpvp/nexvisuals-updates/main/NexVisuals-1.16.5.jar",
-          "sha256": "",
-          "required": true
-        }
-      ]
     }
   },
   "news": [
@@ -44,7 +26,7 @@
       "title": "NexVisuals 1.2.0 — Обновление лаунчера",
       "date": "14 дек",
       "tag": "Релиз",
-      "summary": "Поддержка Minecraft 1.21.11 и 1.16.5 Fabric, автоматическая загрузка Java 21/8 и SHA-256 проверка модов."
+      "summary": "Поддержка Minecraft 1.21.11 Fabric, автоматическая загрузка Java 21 и SHA-256 проверка модов."
     }
   ]
 }
