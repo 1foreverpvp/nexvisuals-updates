@@ -14,7 +14,7 @@
         },
         {
           "fileName": "NexVisuals-1.21.11.jar",
-          "url": "https://githubusercontent.com",
+          "url": "https://raw.githubusercontent.com/1foreverpvp/nexvisuals-updates/main/NexVisuals-1.21.11.jar",
           "sha256": "",
           "required": true
         }
@@ -32,7 +32,7 @@
         },
         {
           "fileName": "NexVisuals-1.16.5.jar",
-          "url": "https://githubusercontent.com",
+          "url": "https://raw.githubusercontent.com/1foreverpvp/nexvisuals-updates/main/NexVisuals-1.16.5.jar",
           "sha256": "",
           "required": true
         }
